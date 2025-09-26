@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|c:\\source\\experiments\\semantickernel.experiments\\quickstart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|solutionrelative:quickstart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|c:\\source\\experiments\\semantickernel.experiments\\quickstart\\lightmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|solutionrelative:quickstart\\lightmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|c:\\source\\experiments\\semantickernel.experiments\\quickstart\\lightsplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C698590-8D21-5D95-CEA6-33121ACA75F1}|QuickStart\\QuickStart.csproj|solutionrelative:quickstart\\lightsplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LightsPlugin.cs",
+              "DocumentMoniker": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\LightsPlugin.cs",
+              "RelativeDocumentMoniker": "QuickStart\\LightsPlugin.cs",
+              "ToolTip": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\LightsPlugin.cs",
+              "RelativeToolTip": "QuickStart\\LightsPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:32:01.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LightModel.cs",
+              "DocumentMoniker": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\LightModel.cs",
+              "RelativeDocumentMoniker": "QuickStart\\LightModel.cs",
+              "ToolTip": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\LightModel.cs",
+              "RelativeToolTip": "QuickStart\\LightModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:31:37.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\Program.cs",
+              "RelativeDocumentMoniker": "QuickStart\\Program.cs",
+              "ToolTip": "C:\\Source\\Experiments\\SemanticKernel.Experiments\\QuickStart\\Program.cs",
+              "RelativeToolTip": "QuickStart\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:18:42.612Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
